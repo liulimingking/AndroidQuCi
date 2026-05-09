@@ -1,0 +1,63 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.aar
+
+# Built output
+build/
+out/
+*.class
+*.dex
+
+# Log files
+*.log
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/compiler.xml
+/.idea/copyright_profiles.xml
+/.idea/encodings.xml
+/.idea/misc.xml
+/.idea/vcs.xml
+/.idea/codeStyles/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+
+# Proguard
+proguard/
+proguard-rules.pro
+
+# Local configuration (contains SDK path, signing config, etc.)
+local.properties
+
+# Gradle wrapper
+gradle/wrapper/gradle-wrapper.jar
+
+# Crashlytics
+crashlytics/
+crashlytics.properties
+crashlytics-build.properties
+
+# Lint
+lint/
+intermediates/
+generated/
+tmp/

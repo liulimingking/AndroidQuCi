@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AndroidTranslate</string>
+    <string name="start_service">Start Overlay</string>
+    <string name="stop_service">Stop Overlay</string>
+    <string name="notification_channel_name">Overlay Service</string>
+    <string name="notification_channel_desc">Required for floating window</string>
+    <string name="accessibility_service_desc">用于获取屏幕文本内容以支持全局取词翻译功能</string>
+</resources>
